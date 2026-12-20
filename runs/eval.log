@@ -1,0 +1,14 @@
+abl_gru 0 mean test acc 0.9451
+abl_noca 0 mean test acc 0.9557
+abl_nocol 0 mean test acc 0.9521
+abl_noedge 0 mean test acc 0.9512
+abl_noenh 0 mean test acc 0.9406
+abl_nofreq 0 mean test acc 0.9534
+abl_std 0 mean test acc 0.962
+crnn_hc3 0 mean test acc 0.9427
+crnn_hc 1 mean test acc 0.7581
+crnn_hc 2 mean test acc 0.788
+crnn_raw 1 mean test acc 0.9185
+crnn_raw 2 mean test acc 0.9324
+proposed 1 mean test acc 0.9537
+proposed 2 mean test acc 0.957

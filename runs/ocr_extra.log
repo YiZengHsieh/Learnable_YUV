@@ -1,0 +1,17 @@
+Downloading detection model, please wait. This may take several minutes depending upon your network connection.
+Downloading recognition model, please wait. This may take several minutes depending upon your network connection.
+/usr/local/lib/python3.13/site-packages/torch/ao/nn/quantized/dynamic/modules/rnn.py:162: UserWarning: torch.quantize_per_tensor, torch.quantize_per_channel and other quantized tensor creation functions that produce tensors with dtype torch.quint8, torch.qint8, and torch.qint32 are deprecated and will be removed in a future PyTorch release. Please see https://github.com/pytorch/pytorch/issues/184982 for more information. (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/quantized/Quantizer.cpp:111.)
+  w_ih = torch.quantize_per_tensor(
+/usr/local/lib/python3.13/site-packages/torch/utils/data/dataloader.py:759: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+easyocr clean 0.025
+easyocr lowlight 0.0
+easyocr bloom 0.005
+easyocr glare 0.01
+easyocr motion 0.02
+easyocr flicker 0.01
+easyocr lowres 0.02
+easyocr mixed 0.03
+easyocr real 0.0
+tesseract_raw real 0.0053475935828877
+tesseract_hc_vote real 0.016042780748663103

@@ -1,0 +1,37 @@
+real crops 187 {np.str_('s01_226_side'): 4, np.str_('s02_62_front'): 22, np.str_('s03_223_side_b'): 9, np.str_('s05_579_front'): 7, np.str_('s06_260_side'): 3, np.str_('s07_620_side'): 37, np.str_('s08_15_side'): 40, np.str_('s09_7_front'): 30, np.str_('s10_7_side'): 16, np.str_('s11_12_side'): 19}
+crnn_raw zero-shot frame acc [0.16]
+   crnn_raw held-out s01_226_side frame acc 0.25
+   crnn_raw held-out s02_62_front frame acc 0.5
+   crnn_raw held-out s03_223_side_b frame acc 0.0
+   crnn_raw held-out s05_579_front frame acc 0.0
+   crnn_raw held-out s06_260_side frame acc 0.0
+   crnn_raw held-out s07_620_side frame acc 0.0
+   crnn_raw held-out s08_15_side frame acc 0.0
+   crnn_raw held-out s09_7_front frame acc 0.1
+   crnn_raw held-out s10_7_side frame acc 0.0
+   crnn_raw held-out s11_12_side frame acc 0.316
+crnn_raw adapted frame acc 0.112
+crnn_hc zero-shot frame acc [0.123]
+   crnn_hc held-out s01_226_side frame acc 0.0
+   crnn_hc held-out s02_62_front frame acc 0.182
+   crnn_hc held-out s03_223_side_b frame acc 0.0
+   crnn_hc held-out s05_579_front frame acc 0.0
+   crnn_hc held-out s06_260_side frame acc 0.0
+   crnn_hc held-out s07_620_side frame acc 0.0
+   crnn_hc held-out s08_15_side frame acc 0.0
+   crnn_hc held-out s09_7_front frame acc 0.0
+   crnn_hc held-out s10_7_side frame acc 0.125
+   crnn_hc held-out s11_12_side frame acc 0.105
+crnn_hc adapted frame acc 0.043
+proposed zero-shot frame acc [0.07]
+   proposed held-out s01_226_side frame acc 0.5
+   proposed held-out s02_62_front frame acc 0.409
+   proposed held-out s03_223_side_b frame acc 0.0
+   proposed held-out s05_579_front frame acc 0.0
+   proposed held-out s06_260_side frame acc 0.0
+   proposed held-out s07_620_side frame acc 0.0
+   proposed held-out s08_15_side frame acc 0.0
+   proposed held-out s09_7_front frame acc 0.0
+   proposed held-out s10_7_side frame acc 0.0
+   proposed held-out s11_12_side frame acc 0.105
+proposed adapted frame acc 0.07
