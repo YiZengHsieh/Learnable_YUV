@@ -1,0 +1,8 @@
+torch>=2.2
+torchvision>=0.17
+numpy
+opencv-python
+pillow
+matplotlib
+# optional: the `tesseract` binary for baselines_tesseract.py
+easyocr==1.7.2
